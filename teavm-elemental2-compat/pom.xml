@@ -24,7 +24,7 @@
     <relocation>
       <groupId>io.instanto</groupId>
       <artifactId>elemental2-compat</artifactId>
-      <version>1.2.3-SNAPSHOT</version>
+      <version>1.2.3.1-SNAPSHOT</version>
       <message>Compatibility libraries are maintained in instanto-io/teavm-compat.</message>
     </relocation>
   </distributionManagement>
