@@ -14,12 +14,12 @@
   <description>Relocated to the independent TeaVM compatibility build.</description>
 
   <properties>
-    <instanto.repository>domino-widgets</instanto.repository>
+    <instanto.repository>domino-tea</instanto.repository>
   </properties>
   <distributionManagement>
     <repository>
       <id>github</id>
-      <url>https://maven.pkg.github.com/instanto-io/domino-widgets</url>
+      <url>https://maven.pkg.github.com/instanto-io/domino-tea</url>
     </repository>
     <relocation>
       <groupId>io.instanto</groupId>

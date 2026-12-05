@@ -8,12 +8,12 @@
     <relativePath/>
   </parent>
   <groupId>io.instanto</groupId>
-  <artifactId>domino-widgets-parent</artifactId>
+  <artifactId>domino-tea-parent</artifactId>
   <version>0.1.0-SNAPSHOT</version>
   <packaging>pom</packaging>
   <name>Domino Widgets</name>
   <description>Shared-source standalone Domino UI browser libraries</description>
-  <url>https://github.com/instanto-io/domino-widgets</url>
+  <url>https://github.com/instanto-io/domino-tea</url>
   <licenses>
     <license>
       <name>Apache-2.0</name>
@@ -21,19 +21,19 @@
     </license>
   </licenses>
   <scm>
-    <url>https://github.com/instanto-io/domino-widgets</url>
-    <connection>scm:git:https://github.com/instanto-io/domino-widgets.git</connection>
-    <developerConnection>scm:git:ssh://git@github.com/instanto-io/domino-widgets.git</developerConnection>
+    <url>https://github.com/instanto-io/domino-tea</url>
+    <connection>scm:git:https://github.com/instanto-io/domino-tea.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/instanto-io/domino-tea.git</developerConnection>
     <tag>HEAD</tag>
   </scm>
   <distributionManagement>
     <repository>
       <id>github</id>
-      <url>https://maven.pkg.github.com/instanto-io/domino-widgets</url>
+      <url>https://maven.pkg.github.com/instanto-io/domino-tea</url>
     </repository>
   </distributionManagement>
   <properties>
-    <instanto.repository>domino-widgets</instanto.repository>
+    <instanto.repository>domino-tea</instanto.repository>
     <spotbugs.skip>false</spotbugs.skip>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

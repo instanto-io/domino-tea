@@ -51,7 +51,7 @@
     "testPrefix": "domino-rest-shared/src/test/java/",
     "testResourcesPrefix": "src/test/resources/",
     "adapterOrigin": {
-      "repository": "https://github.com/instanto-io/domino-widgets",
+      "repository": "https://github.com/instanto-io/domino-tea",
       "commit": "2a0679df1b919d57621951ba6fef307dbea452ee",
       "archive": "upstream/domino-ui.tar.gz",
       "sha256": "27adb6a57e5b6b7ef10b0f0998e9bdc25893bd233dce982cb4332e1b17326361",

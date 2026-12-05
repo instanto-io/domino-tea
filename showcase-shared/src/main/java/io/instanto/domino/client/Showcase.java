@@ -6,7 +6,7 @@ import java.util.List;
 
 /** Shared public gallery; diagnostic fixtures have explicit, separate routes. */
 public final class Showcase {
-  private static final String REPO = "https://github.com/instanto-io/domino-widgets";
+  private static final String REPO = "https://github.com/instanto-io/domino-tea";
 
   public static void mount() {
     String query = DomGlobal.location.search;

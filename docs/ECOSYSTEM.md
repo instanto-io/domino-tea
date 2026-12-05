@@ -256,8 +256,8 @@ logger. A separate negative compilation check confirms that adding the old
 The logger JAR contains neither `org.slf4j` classes nor a JVM provider service
 registration. Formatting and `git diff --check` pass.
 
-The showcase exposes [Markdown](https://instanto-io.github.io/domino-widgets/teavm/?page=markdown)
-and [logging](https://instanto-io.github.io/domino-widgets/teavm/?page=logging)
+The showcase exposes [Markdown](https://instanto-io.github.io/domino-tea/teavm/?page=markdown)
+and [logging](https://instanto-io.github.io/domino-tea/teavm/?page=logging)
 playgrounds, with Java examples linked from each page. Six additional browser
 scenarios cover editing, renderer switching, samples, safe output handling,
 level filtering, marker routes, and nested MDC restoration.

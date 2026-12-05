@@ -18,11 +18,11 @@ The `io.instanto` Maven group distinguishes this independently maintained port
 from official DominoKit releases. See [widget coverage](docs/COMPATIBILITY.md)
 for its current support and limitations.
 
-**[Explore the TeaVM showcase](https://instanto-io.github.io/domino-widgets/teavm/).**
+**[Explore the TeaVM showcase](https://instanto-io.github.io/domino-tea/teavm/).**
 
-Try the [Markdown playground](https://instanto-io.github.io/domino-widgets/teavm/?page=markdown)
+Try the [Markdown playground](https://instanto-io.github.io/domino-tea/teavm/?page=markdown)
 for live editing and four output formats, or the
-[logging playground](https://instanto-io.github.io/domino-widgets/teavm/?page=logging)
+[logging playground](https://instanto-io.github.io/domino-tea/teavm/?page=logging)
 for SLF4J levels, marker routing and scoped MDC.
 
 ## Start a page
@@ -105,9 +105,9 @@ build instructions are in [development](docs/DEVELOPMENT.md).
 
 ## Quality
 
-SpotBugs runs on every build. High-priority findings fail the build, and all findings are published to [code scanning](https://github.com/instanto-io/domino-widgets/security/code-scanning). SonarQube analysis runs on `main` against the organisation's private instance; maintainers see the gate, coverage and issue counts in the workflow summary. The Sonar quality gate is advisory, so a snapshot still publishes when only that gate fails.
+SpotBugs runs on every build. High-priority findings fail the build, and all findings are published to [code scanning](https://github.com/instanto-io/domino-tea/security/code-scanning). SonarQube analysis runs on `main` against the organisation's private instance; maintainers see the gate, coverage and issue counts in the workflow summary. The Sonar quality gate is advisory, so a snapshot still publishes when only that gate fails.
 
-See [Actions](https://github.com/instanto-io/domino-widgets/actions) for the latest verification and quality summary.
+See [Actions](https://github.com/instanto-io/domino-tea/actions) for the latest verification and quality summary.
 
 ## Upstream credits
 
