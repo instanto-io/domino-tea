@@ -1,22 +1,20 @@
-# Domino Widgets for TeaVM
+# Domino Tea
 
-Domino Widgets runs [DominoKit's Domino UI](https://github.com/DominoKit/domino-ui)
-Java widgets on TeaVM. It preserves the upstream
-`org.dominokit.domino.ui` API for forms, calendars, tables and dialogs.
-This repository provides the TeaVM adaptation; GWT users can use DominoKit's
-upstream distribution.
+Domino Tea runs [DominoKit's Domino UI](https://github.com/DominoKit/domino-ui)
+Java widgets on TeaVM. It preserves the upstream `org.dominokit.domino.ui` API
+for forms, calendars, tables and dialogs.
 
 The pinned widget sources and assets are based on **Domino UI 2.1.3**. See the
 [upgrade notes](docs/UPSTREAM-UPGRADE.md) for retained adaptations and the status
 of the other announced DominoKit releases.
 
-Independent TeaVM ports of **Domino History 1.0.6**, **Domino REST 2.0.2**,
-**Domino Jackson 1.0.6**, and **domino-md 1.0.0** are also included. They use the shared compatibility runtime without depending
-on the widget library. See [ecosystem usage](docs/ECOSYSTEM.md).
+TeaVM ports of **Domino History 1.0.6**, **Domino REST 2.0.2**,
+**Domino Jackson 1.0.6**, and **domino-md 1.0.0** are also included. They use
+the shared compatibility runtime independently of the widget library. See
+[ecosystem usage](docs/ECOSYSTEM.md).
 
-The `io.instanto` Maven group distinguishes this independently maintained port
-from official DominoKit releases. See [widget coverage](docs/COMPATIBILITY.md)
-for its current support and limitations.
+See [widget coverage](docs/COMPATIBILITY.md) for current support and
+limitations.
 
 **[Explore the TeaVM showcase](https://instanto-io.github.io/domino-tea/teavm/).**
 
