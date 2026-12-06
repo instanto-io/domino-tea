@@ -38,7 +38,7 @@
   {
     "id": "array-constructor",
     "scope": "elemental2.core.JsArray",
-    "mechanism": "Add an explicit zero-argument constructor because TeaVM 0.15 does not spread constructor varargs",
+    "mechanism": "Add an explicit zero-argument constructor because TeaVM does not spread constructor varargs",
     "unsupported": "Native constructor varargs with supplied arguments remain outside the supported surface",
     "tests": [
       "Intl widget initialization",

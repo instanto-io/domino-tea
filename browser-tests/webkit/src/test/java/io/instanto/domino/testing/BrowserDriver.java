@@ -10,6 +10,9 @@ import java.util.List;
 
 /** Runs the shared feature assertions with real WebKit input on the JVM. */
 public final class BrowserDriver implements Browser {
+  // Loaded CI runners can take longer than 10 seconds to mount the heaviest gallery pages.
+  private static final double DEFAULT_TIMEOUT_MILLIS = 30_000;
+
   /*
    * One Playwright driver and one WebKit for the whole test JVM. Starting both for every
    * scenario cost seconds each time and, on a loaded runner, pushed page loads past their
@@ -53,7 +56,7 @@ public final class BrowserDriver implements Browser {
                     .setLocale("en-US")
                     .setTimezoneId("UTC"));
     page = context.newPage();
-    page.setDefaultTimeout(10000);
+    page.setDefaultTimeout(DEFAULT_TIMEOUT_MILLIS);
     failures.clear();
     page.onPageError(failures::add);
     page.onResponse(

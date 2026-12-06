@@ -11,8 +11,8 @@
   <artifactId>domino-tea-parent</artifactId>
   <version>0.1.0-SNAPSHOT</version>
   <packaging>pom</packaging>
-  <name>Domino Widgets</name>
-  <description>Shared-source standalone Domino UI browser libraries</description>
+  <name>Domino Tea</name>
+  <description>Shared-source Domino UI and DominoKit libraries for TeaVM</description>
   <url>https://github.com/instanto-io/domino-tea</url>
   <licenses>
     <license>

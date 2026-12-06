@@ -9,8 +9,9 @@ The pinned widget sources and assets are based on **Domino UI 2.1.3**. See the
 of the other announced DominoKit releases.
 
 TeaVM ports of **Domino History 1.0.6**, **Domino REST 2.0.2**,
-**Domino Jackson 1.0.6**, and **domino-md 1.0.0** are also included. They use
-the shared compatibility runtime independently of the widget library. See
+**Domino Jackson 1.0.6**, **domino-md 1.0.0**, and
+**Domino SLF4J Logger 2.0.1** are also included. They use the shared
+compatibility runtime independently of the widget library. See
 [ecosystem usage](docs/ECOSYSTEM.md).
 
 See [widget coverage](docs/COMPATIBILITY.md) for current support and

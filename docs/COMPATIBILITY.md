@@ -1,6 +1,6 @@
 # Coverage and limitations
 
-A compiled declaration is not evidence of browser behaviour. `browser-tested` below refers only to the named scenarios. The last complete development and optimised production run passed the shared 115-scenario suite in Chromium, Firefox and WebKit, including the three reference pages. Native scrolling checks passed on both builds; two platform-specific cases were skipped as expected. See the [verified CI run](https://github.com/instanto-io/domino-tea/actions/runs/35999251003) for the recorded outcomes; its artifacts hold the compiler and source metadata. Two further rich-text formatting scenarios passed focused local checks. The suite now has 124 scenarios per engine after the release and ecosystem additions; a complete run of that expanded matrix remains pending. The current local release validation and Firefox limitation are recorded in [release intake](UPSTREAM-UPGRADE.md) and [ecosystem usage](ECOSYSTEM.md).
+A compiled declaration is not evidence of browser behaviour. `browser-tested` below refers only to the named scenarios. The suite contains 139 scenarios per engine. See [Actions](https://github.com/instanto-io/domino-tea/actions) for the latest verification run, its browser-engine results and the recorded artifacts. The development and production validation history is described in [release intake](UPSTREAM-UPGRADE.md) and [ecosystem usage](ECOSYSTEM.md).
 
 | Area | Coverage |
 |---|---|
@@ -22,18 +22,19 @@ A compiled declaration is not evidence of browser behaviour. `browser-tested` be
 | Elemental2 and JsInterop foundations | Inherited fields, globals/native constructors, generic arrays/maps, native and Java identity, primitive conversion, missing values, null/undefined, custom events, union timer callbacks |
 | Independent reuse | Published Elemental2 console logger uses compatibility artifacts without Domino or Verrai |
 | Remaining widget behaviours | `compiles`; a gallery render test does not establish all interactions, accessibility or edge cases |
-| Native constructor varargs with supplied arguments | `unsupported`; TeaVM 0.15 does not spread them. Zero-argument Array is explicitly adapted |
+| Native constructor varargs with supplied arguments | `unsupported`; TeaVM does not spread them. Zero-argument Array is explicitly adapted |
 | `Js.asConstructorFn(Class)` | `unsupported`; explicit failure rather than an invented reflection mapping |
 | Arbitrary JsInterop reflection/base surface | Outside the implemented subset |
-| Optional Domino history/REST packages | Not included; native API contracts above do not certify those optional libraries |
+| Separate DominoKit libraries | Available as separate TeaVM ports, including History, REST, Jackson, Markdown and SLF4J Logger; see [ecosystem usage](ECOSYSTEM.md) |
+| Domino Brix | Not ported; deliberately deferred in favour of the existing Sarto CDI composition model |
 | WebAssembly GC | Outside the supported browser-JavaScript targets |
 
-Baseline: TeaVM 0.15.0, JDK 21, Java release 17, Elemental2 1.2.3, native JsInterop base 1.0.1 and annotations 2.0.2. Current builds use upstream links for comparison.
+Baseline: TeaVM 0.17.0, JDK 21, Java release 17, Elemental2 1.2.3, native JsInterop base 1.0.1 and annotations 2.0.2. Current builds use upstream links for comparison.
 
 The complete widget archive is retained. Original widget implementations are shared;
 the [details-renderer correction](DESIGN.md#record-details-and-parent-rows) is applied
-when generating the port. The framework demo shell, optional history/REST modules
-and annotation/webjar processor build machinery are excluded from the runtime
+when generating the port. The framework demo shell, separate library ports and
+annotation/webjar processor build machinery are excluded from the widget runtime
 libraries. Checked-in generated icons and their inputs are retained.
 
 Known upstream behaviour: rapid tree collapse during the expansion animation can leave height inconsistent with the collapsed flag (also reproduced on GWT); the normal expand/collapse contract waits for the animation to finish.  `DataTable.filterRows` adds `table-row-filtered`, but the pinned stylesheet has no corresponding hiding rule. Tests use actual data-store search filtering. GitHub Pages has no upload backend, and gallery media rendering does not certify playback or device APIs. Further application-layout interactions, locale/time-zone edge cases, upload cancellation/error/retry, rich-text toolbar/clipboard and optional integrations need further targeted contracts.

@@ -233,7 +233,7 @@ nested scope cleanup after exceptions, idempotent closing, six level thresholds
 and lazy argument suppression. The showcase and REST smoke application also use
 this backend.
 
-## Local validation (2026-10-18)
+## Recorded local validation (2026-10-18)
 
 The combined `mvn -Pproduction clean install` passes with all 258 JVM tests
 (245 upstream library tests, three port/mapper regressions, nine build-tool tests,
@@ -250,7 +250,8 @@ with its intentional WebKit skip for Chromium-only touch injection. Firefox
 remains unverified locally for this release because of the launcher/runtime
 issues described in the release notes; CI runs the full Firefox suite.
 
-The standalone consumer example builds successfully with TeaVM 0.16.0 and the new
+The standalone consumer example builds successfully with the inherited TeaVM version
+(0.16.0 at the time of this run; current builds inherit 0.17.0) and the new
 logger. A separate negative compilation check confirms that adding the old
 `teavm-extras-slf4j` compiler plugin fails with the intended migration message.
 The logger JAR contains neither `org.slf4j` classes nor a JVM provider service
